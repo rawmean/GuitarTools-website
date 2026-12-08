@@ -253,6 +253,31 @@ section { padding: 88px 0; }
 }
 .section-head p { color: var(--ink-mute); font-size: 1.05rem; }
 
+/* ---------- Music Scanner ---------- */
+
+#music-scanner { scroll-margin-top: 88px; }
+.scanner-section { background: #fff4e6; }
+.scanner-inner { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 72px; align-items: center; }
+.scanner-inner > * { min-width: 0; }
+.scanner-copy .eyebrow { color: #96500b; }
+.scanner-copy h2 { font-family: var(--font-display); font-size: clamp(2.3rem, 4.5vw, 3.7rem); line-height: 1.1; margin-bottom: 24px; }
+.scanner-lead { color: var(--ink-soft); font-size: 1.12rem; max-width: 510px; }
+.scanner-steps { list-style: none; counter-reset: scanner; display: grid; gap: 24px; margin: 32px 0; }
+.scanner-steps li { counter-increment: scanner; display: grid; grid-template-columns: 36px 1fr; column-gap: 14px; }
+.scanner-steps li::before { content: counter(scanner); grid-row: span 2; width: 34px; height: 34px; display: grid; place-items: center; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 600; }
+.scanner-steps strong { margin-bottom: 4px; }
+.scanner-steps span { color: var(--ink-soft); font-size: 0.96rem; }
+.scanner-copy .btn-primary { color: var(--ink); }
+.scanner-note { margin-top: 18px; font-size: 0.82rem; color: var(--ink-soft); max-width: 510px; }
+.scanner-art { width: min(100%, 365px); margin: 0 auto; }
+.scanner-art img { width: 100%; height: auto; border-radius: 18px; box-shadow: var(--shadow-lg); }
+.scanner-art figcaption { margin-top: 16px; text-align: center; color: var(--ink-soft); font-size: 0.82rem; }
+@media (max-width: 860px) {
+  .scanner-inner { grid-template-columns: 1fr; gap: 40px; }
+  .scanner-copy { max-width: 560px; margin: 0 auto; }
+  .scanner-art { max-width: 340px; }
+}
+
 /* ---------- Feature cards ---------- */
 
 .features-grid {
