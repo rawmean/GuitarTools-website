@@ -209,6 +209,7 @@ a { color: inherit; text-decoration: none; }
   box-shadow: var(--shadow-lg), 0 0 120px rgba(251, 149, 43, 0.25);
 }
 .hero-chip {
+  display: none;
   position: absolute;
   background: rgba(255, 255, 255, 0.09);
   border: 1px solid rgba(255, 255, 255, 0.18);
@@ -236,7 +237,6 @@ a { color: inherit; text-decoration: none; }
   .hero-inner { padding: 0 24px 56px; text-align: center; }
   .hero p.lead { margin-left: auto; margin-right: auto; }
   .hero-cta { justify-content: center; }
-  .hero-chip { display: none; }
   .hero-copy { padding-top: 48px; }
 }
 
